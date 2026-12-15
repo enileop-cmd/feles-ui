@@ -155,7 +155,9 @@ function PhotoDetail() {
                     <img
                       src={imageUrl}
                       alt={language === 'en' && photo.title_en ? photo.title_en : photo.title_ar}
-                      className="object-contain max-w-[90vw] max-h-[90vh]"
+                      draggable={false}
+                      onContextMenu={(e) => e.preventDefault()}
+                      className="object-contain max-w-[90vw] max-h-[90vh] select-none"
                     />
                   )}
                   {allImages.length > 1 && (
