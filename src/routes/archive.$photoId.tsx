@@ -145,9 +145,19 @@ function PhotoDetail() {
                   )}
                 </div>
               </DialogTrigger>
-              <DialogContent className="max-w-5xl bg-background border-none p-2">
+              <DialogContent className="w-auto max-w-[95vw] sm:max-w-[95vw] bg-background border-none p-2">
                 <DialogTitle className="sr-only">{language === 'en' && photo.title_en ? photo.title_en : photo.title_ar}</DialogTitle>
-                <div className="relative w-full aspect-[4/3] rounded overflow-hidden" style={backgroundStyle}>
+                <div
+                  className="relative flex items-center justify-center rounded overflow-hidden"
+                  style={imageUrl ? undefined : { ...backgroundStyle, width: "min(90vw, 64rem)", aspectRatio: "4 / 3" }}
+                >
+                  {imageUrl && (
+                    <img
+                      src={imageUrl}
+                      alt={language === 'en' && photo.title_en ? photo.title_en : photo.title_ar}
+                      className="object-contain max-w-[90vw] max-h-[90vh]"
+                    />
+                  )}
                   {allImages.length > 1 && (
                     <>
                       <button 
