@@ -5,7 +5,7 @@ import { PageHeader } from "@/components/PageHeader";
 export const Route = createFileRoute("/heritage")({
   head: () => ({
     meta: [
-      { title: "التراث غير المادي · عدسة فيليكس" },
+      { title: "التراث غير المادي · أرشف للتوثيق" },
       { name: "description", content: "فئات التراث غير المادي في اليمن: العمارة، الحرف، الزوامل، الطقوس، الحكايات، المخطوطات." },
     ],
   }),

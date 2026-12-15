@@ -5,7 +5,7 @@ export function Footer() {
     <footer className="bg-foreground text-background py-16 px-6 mt-24">
       <div className="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
         <div className="md:col-span-2 max-w-sm">
-          <h2 className="text-2xl font-bold mb-4 text-accent">عدسة فيليكس</h2>
+          <h2 className="text-2xl font-bold mb-4 text-accent">مؤسسة أرشف للتنمية والتوثيق الثقافي</h2>
           <p className="text-sm text-background/60 leading-relaxed">
             مشروع غير ربحي لحفظ التراث غير المادي والذاكرة البصرية اليمنية للأجيال
             القادمة والباحثين حول العالم.
@@ -31,7 +31,7 @@ export function Footer() {
         </div>
       </div>
       <div className="max-w-7xl mx-auto mt-14 pt-6 border-t border-background/10 flex flex-col sm:flex-row justify-between gap-2 text-[10px] font-mono uppercase tracking-widest text-background/40">
-        <span>© 2026 عدسة فيليكس — جميع الحقوق محفوظة</span>
+        <span>© 2026 مؤسسة أرشف للتنمية والتوثيق الثقافي — جميع الحقوق محفوظة</span>
         <span>صنع في اليمن</span>
       </div>
     </footer>

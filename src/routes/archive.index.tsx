@@ -15,7 +15,7 @@ export const Route = createFileRoute("/archive/")({
   }),
   head: () => ({
     meta: [
-      { title: "الأرشيف · عدسة فيليكس" },
+      { title: "الأرشيف · أرشف للتوثيق" },
       { name: "description", content: "تصفّح آلاف الصور من الأرشيف البصري اليمني." },
     ],
   }),
