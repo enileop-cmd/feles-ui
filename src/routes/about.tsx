@@ -4,8 +4,8 @@ import { PageHeader } from "@/components/PageHeader";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "عن المنصة · مؤسسة أرشف للتوثيق والتنمية الثقافية" },
-      { name: "description", content: "قصة مؤسسة أرشف للتوثيق والتنمية الثقافية (Arshef) للحفاظ على التراث البصري اليمني." },
+      { title: "عن المنصة · مؤسسة أرشف للتنمية والتوثيق الثقافي" },
+      { name: "description", content: "قصة مؤسسة أرشف للتنمية والتوثيق الثقافي (Arshef) للحفاظ على التراث البصري اليمني." },
     ],
   }),
   component: AboutPage,
@@ -23,13 +23,13 @@ function AboutPage() {
       <div className="max-w-4xl mx-auto px-6 py-12 md:py-20 space-y-16">
         <section className="prose prose-stone dark:prose-invert max-w-none text-foreground/90">
           <p className="text-xl leading-relaxed text-foreground font-medium mb-8">
-            "مؤسسة أرشف للتوثيق والتنمية الثقافية" (Arshef) هي مشروع أرشيفي رقمي يهدف إلى جمع وتوثيق التراث البصري لليمن، 
+            "مؤسسة أرشف للتنمية والتوثيق الثقافي" (Arshef) هي مشروع أرشيفي رقمي يهدف إلى جمع وتوثيق التراث البصري لليمن، 
             من الصور الفوتوغرافية النادرة للمدن والقرى والمعالم التاريخية، إلى جانب التوثيق 
             المرئي للتراث اللامادي من عادات وتقاليد وحرف يدوية.
           </p>
 
           <p className="text-lg leading-relaxed text-muted-foreground bg-accent/5 p-6 rounded-md border-r-4 border-accent">
-            <strong>عن الاسم:</strong> يجمع اسم "أرشف" (Arshef) بين فعل الأرشفة وحفظ الذاكرة، ويعكس رسالة المؤسسة في التوثيق والتنمية الثقافية للتراث اليمني. نسعى من خلاله إلى تسليط الضوء على الإرث الغني والمشرق لهذا البلد الأصيل.
+            <strong>عن الاسم:</strong> يجمع اسم "أرشف" (Arshef) بين فعل الأرشفة وحفظ الذاكرة، ويعكس رسالة المؤسسة في التنمية والتوثيق الثقافي للتراث اليمني. نسعى من خلاله إلى تسليط الضوء على الإرث الغني والمشرق لهذا البلد الأصيل.
           </p>
 
           <h2 className="text-2xl font-bold text-accent mt-12 mb-6">رؤيتنا</h2>
