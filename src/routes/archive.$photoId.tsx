@@ -12,7 +12,7 @@ import { SkeletonCard } from "@/components/SkeletonCard";
 
 export const Route = createFileRoute("/archive/$photoId")({
   head: () => ({
-    meta: [{ title: "صورة · عدسة فيليكس" }],
+    meta: [{ title: "صورة · أرشف للتوثيق" }],
   }),
   component: PhotoDetail,
   notFoundComponent: () => (

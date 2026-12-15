@@ -7,7 +7,7 @@ import { Clock } from "lucide-react";
 export const Route = createFileRoute("/timeline")({
   head: () => ({
     meta: [
-      { title: "الجدول الزمني · عدسة فيليكس" },
+      { title: "الجدول الزمني · أرشف للتوثيق" },
       { name: "description", content: "رحلة زمنية بصرية عبر تاريخ اليمن، من مطلع القرن العشرين حتى اليوم." },
     ],
   }),

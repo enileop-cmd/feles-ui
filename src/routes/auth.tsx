@@ -6,7 +6,7 @@ import { toast } from "sonner";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "تسجيل الدخول · عدسة فيليكس" },
+      { title: "تسجيل الدخول · أرشف للتوثيق" },
       { name: "description", content: "سجّل الدخول أو أنشئ حساباً للتعليق وحفظ المفضلة." },
     ],
   }),
@@ -53,7 +53,7 @@ function AuthPage() {
       <div className="w-full max-w-md">
         <div className="text-center mb-10">
           <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-accent block mb-3">
-            عدسة فيليكس
+            أرشف للتوثيق
           </span>
           <h1 className="text-3xl font-bold">
             {mode === "signin" ? "أهلاً بعودتك" : mode === "signup" ? "انضم إلى الأرشيف" : "استعادة كلمة المرور"}

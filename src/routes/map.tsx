@@ -11,7 +11,7 @@ const MapClient = lazy(() => import("@/components/MapClient"));
 export const Route = createFileRoute("/map")({
   head: () => ({
     meta: [
-      { title: "الخريطة التفاعلية · عدسة فيليكس" },
+      { title: "الخريطة التفاعلية · أرشف للتوثيق" },
       { name: "description", content: "خريطة اليمن التفاعلية لاستكشاف المواقع المؤرشفة." },
     ],
   }),

@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════
-// Felix Lens (Felen) — TypeScript Database Types
+// Arshef — TypeScript Database Types
 // Auto-corresponds to the SQL schema in supabase/migrations/
 // ═══════════════════════════════════════════════════════════════
 

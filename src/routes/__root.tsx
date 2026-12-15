@@ -29,7 +29,7 @@ export function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
-        <p className="font-mono text-[11px] uppercase tracking-widest text-accent mb-4">عدسة فيليكس</p>
+        <p className="font-mono text-[11px] uppercase tracking-widest text-accent mb-4">أرشف للتوثيق</p>
         <h1 className="text-7xl font-bold text-foreground">٤٠٤</h1>
         <h2 className="mt-4 text-xl font-semibold text-foreground">الصفحة غير موجودة</h2>
         <p className="mt-2 text-sm text-muted-foreground">
@@ -91,10 +91,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "عدسة فيليكس · أرشيف التراث البصري اليمني" },
+      { title: "مؤسسة أرشف للتنمية والتوثيق الثقافي · Arshef" },
       { name: "description", content: "منصة رقمية لأرشفة الصور والقصص المرتبطة بالتراث غير المادي في اليمن: الأماكن، الحرف، الزوامل، الطقوس والحكايات الشعبية." },
       { name: "author", content: "فهد الظرافي و محمد رشاد" },
-      { property: "og:title", content: "عدسة فيليكس · أرشيف التراث البصري اليمني" },
+      { property: "og:title", content: "مؤسسة أرشف للتنمية والتوثيق الثقافي · Arshef" },
       { property: "og:description", content: "أرشيف رقمي بصري للتراث اليمني غير المادي." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════
-// Felix Lens — Edge Function: fetch-serpapi-place
+// Arshef — Edge Function: fetch-serpapi-place
 // Enriches a place record with data from SerpAPI Google Maps
 //
 // Deploy: supabase functions deploy fetch-serpapi-place

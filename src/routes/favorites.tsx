@@ -9,7 +9,7 @@ import { Heart, FolderPlus } from "lucide-react";
 export const Route = createFileRoute("/favorites")({
   head: () => ({
     meta: [
-      { title: "المفضلة · عدسة فيليكس" },
+      { title: "المفضلة · أرشف للتوثيق" },
       { name: "description", content: "الصور التي قمت بحفظها من الأرشيف." },
     ],
   }),

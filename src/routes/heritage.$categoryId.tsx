@@ -6,7 +6,7 @@ import { ArrowLeft } from "lucide-react";
 
 export const Route = createFileRoute("/heritage/$categoryId")({
   head: () => ({
-    meta: [{ title: "فئة تراث · عدسة فيليكس" }],
+    meta: [{ title: "فئة تراث · أرشف للتوثيق" }],
   }),
   notFoundComponent: () => (
     <div className="max-w-3xl mx-auto p-16 text-center">

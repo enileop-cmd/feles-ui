@@ -15,7 +15,7 @@ import {
 export const Route = createFileRoute("/admin")({
   head: () => ({
     meta: [
-      { title: "لوحة الإدارة · عدسة فيليكس" },
+      { title: "لوحة الإدارة · أرشف للتوثيق" },
       { name: "description", content: "لوحة إدارة الأرشيف والمحتوى والمستخدمين." },
       { name: "robots", content: "noindex" },
     ],
@@ -48,7 +48,7 @@ function AdminLayout() {
             <ArrowLeft className="size-4" /> {t("backToSite")}
           </Link>
           <h1 className="text-xl font-bold mt-4 text-sidebar-primary">
-            عدسة فيليكس
+            أرشف للتوثيق
             <span className="block text-[10px] font-mono uppercase tracking-widest text-sidebar-foreground/50 mt-1">
               {t("adminPanel")}
             </span>

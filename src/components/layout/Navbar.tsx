@@ -57,7 +57,7 @@ export function Navbar() {
               <SheetTitle className="sr-only">القائمة الرئيسية</SheetTitle>
               <div className="flex flex-col gap-6 mt-8">
                 <Link to="/" className="text-xl font-bold tracking-tight text-accent mb-4">
-                  عدسة فيليكس
+                  أرشف للتوثيق
                 </Link>
                 <div className="flex flex-col gap-4">
                   {NAV.map((n) => (
@@ -101,7 +101,7 @@ export function Navbar() {
           </Sheet>
 
           <Link to="/" className="text-xl font-bold tracking-tight text-accent shrink-0">
-            عدسة فيليكس
+            أرشف للتوثيق
           </Link>
 
           {/* Desktop nav */}
